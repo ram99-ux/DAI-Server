@@ -33,4 +33,8 @@ export class ApiError extends Error {
   static tooManyRequests(message = 'Too many requests, please try again later') {
     return new ApiError(429, message)
   }
+
+  static serviceUnavailable(message = 'Service temporarily unavailable') {
+    return new ApiError(503, message)
+  }
 }

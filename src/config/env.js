@@ -41,6 +41,7 @@ export const env = {
   trustProxy: bool('TRUST_PROXY', false),
 
   db: {
+    enabled: bool('DB_ENABLED', true),
     host: text('DB_HOST', '127.0.0.1'),
     port: num('DB_PORT', 3306),
     name: text('DB_NAME', 'taskflow'),
